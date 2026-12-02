@@ -73,6 +73,14 @@ Ces tailles sont trop petites pour conclure sur un facteur `√log n`.
 3. Borner `Σ g(z) e(⟨ξ, z⟩)` sur ℤ[i] pour `g = 2^(−Ω)`.
 4. Relier les définitions Lean à celles de Formal Conjectures.
 
+## État du travail et contact
+
+Le travail est en pause. Il reprendra quand j'aurai acquis les connaissances nécessaires,
+surtout en théorie analytique des nombres et en géométrie d'incidence.
+
+Une idée, une erreur à signaler, une référence à suggérer ? Écrivez-moi :
+[heydensavina@gmail.com](mailto:heydensavina@gmail.com).
+
 ## Références consultées
 
 Lecture partielle, limitée aux passages utiles.
