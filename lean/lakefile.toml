@@ -1,0 +1,16 @@
+name = "pinned_distances"
+version = "0.1.0"
+defaultTargets = ["PinnedDistances"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "PinnedDistances"
